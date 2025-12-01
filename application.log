@@ -1,0 +1,516 @@
+2025-11-30T08:49:59.720+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:49:59.722+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:50:00.089+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:50:00.123+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 1 JPA repository interface.
+2025-11-30T08:50:00.328+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:50:00.330+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:50:00.332+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:50:00.381+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 656 ms
+2025-11-30T08:50:00.478+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:50:00.537+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:50:00.539+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2025-11-30T08:50:00.548+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1f2a093d
+2025-11-30T08:50:00.548+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2025-11-30T08:50:00.551+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:50:00.551+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:50:00.555+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:50:00.668+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:50:00.738+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:50:00.880+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:50:00.943+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 4026fe93-d88a-4509-916f-6ef31c054572
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:50:00.945+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:50:01.271+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:50:01.275+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.664 seconds (process running for 126.795)
+2025-11-30T08:50:01.279+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:50:34.401+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-11-30T08:50:34.404+05:30  INFO 14700 --- [finance-app] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:50:34.419+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:50:34.422+05:30  INFO 14700 --- [finance-app] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:50:34.424+05:30  INFO 14700 --- [finance-app] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2025-11-30T08:50:34.429+05:30  INFO 14700 --- [finance-app] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2025-11-30T08:50:34.583+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:50:34.583+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:50:34.962+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:50:34.987+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interface.
+2025-11-30T08:50:35.187+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:50:35.188+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:50:35.188+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:50:35.234+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 649 ms
+2025-11-30T08:50:35.323+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:50:35.381+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:50:35.381+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2025-11-30T08:50:35.399+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@8ab252e
+2025-11-30T08:50:35.400+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2025-11-30T08:50:35.400+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:50:35.405+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:50:35.405+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:50:35.511+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:50:35.584+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:50:35.731+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:50:35.800+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 194a61df-6fc9-439b-9253-380632b20253
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:50:35.803+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:50:36.163+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:50:36.163+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.644 seconds (process running for 161.688)
+2025-11-30T08:50:36.163+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:51:35.157+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-11-30T08:51:35.159+05:30  INFO 14700 --- [finance-app] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:51:35.169+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:51:35.175+05:30  INFO 14700 --- [finance-app] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:51:35.175+05:30  INFO 14700 --- [finance-app] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2025-11-30T08:51:35.181+05:30  INFO 14700 --- [finance-app] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2025-11-30T08:51:35.300+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:51:35.300+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:51:35.641+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:51:35.665+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interface.
+2025-11-30T08:51:35.872+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:51:35.873+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:51:35.873+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:51:35.908+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 594 ms
+2025-11-30T08:51:35.993+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:51:36.060+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:51:36.062+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2025-11-30T08:51:36.070+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@721a8e1f
+2025-11-30T08:51:36.072+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2025-11-30T08:51:36.076+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:51:36.076+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:51:36.076+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:51:36.185+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:51:36.252+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:51:36.379+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:51:36.444+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b02ff258-1515-4e08-9c96-085131813fae
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:51:36.444+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:51:36.735+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:51:36.735+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.484 seconds (process running for 222.263)
+2025-11-30T08:51:36.735+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:54:40.646+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-11-30T08:54:40.649+05:30  INFO 14700 --- [finance-app] [Thread-21] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:54:40.659+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:54:40.662+05:30  INFO 14700 --- [finance-app] [Thread-21] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:54:40.663+05:30  INFO 14700 --- [finance-app] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2025-11-30T08:54:40.666+05:30  INFO 14700 --- [finance-app] [Thread-21] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2025-11-30T08:54:40.792+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:54:40.792+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:54:41.167+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:54:41.189+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 1 JPA repository interface.
+2025-11-30T08:54:41.376+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:54:41.377+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:54:41.378+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:54:41.434+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 637 ms
+2025-11-30T08:54:41.530+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:54:41.592+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:54:41.593+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2025-11-30T08:54:41.602+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@320fb234
+2025-11-30T08:54:41.602+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2025-11-30T08:54:41.605+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:54:41.606+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:54:41.607+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:54:41.699+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:54:41.757+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:54:41.858+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:54:41.928+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: bea33463-e3b7-47ce-ab26-4d2e8b7f3848
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:54:41.930+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:54:42.265+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:54:42.268+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.528 seconds (process running for 407.79)
+2025-11-30T08:54:42.271+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:55:01.100+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-11-30T08:55:01.100+05:30  INFO 14700 --- [finance-app] [Thread-25] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:55:01.112+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:55:01.118+05:30  INFO 14700 --- [finance-app] [Thread-25] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:55:01.118+05:30  INFO 14700 --- [finance-app] [Thread-25] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2025-11-30T08:55:01.123+05:30  INFO 14700 --- [finance-app] [Thread-25] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
+2025-11-30T08:55:01.251+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:55:01.253+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:55:01.622+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:55:01.640+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
+2025-11-30T08:55:01.803+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:55:01.803+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:55:01.803+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:55:01.861+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 603 ms
+2025-11-30T08:55:01.961+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:55:02.012+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:55:02.016+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2025-11-30T08:55:02.022+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b59829c
+2025-11-30T08:55:02.023+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2025-11-30T08:55:02.025+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:55:02.028+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:55:02.028+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:55:02.130+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:55:02.199+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:55:02.334+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:55:02.398+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 0e298f8b-cdd9-4fd5-b68a-bb35f06cc702
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:55:02.400+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:55:02.690+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:55:02.694+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.498 seconds (process running for 428.215)
+2025-11-30T08:55:02.696+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:55:04.089+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-11-30T08:55:04.092+05:30  INFO 14700 --- [finance-app] [Thread-29] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:55:04.100+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:55:04.104+05:30  INFO 14700 --- [finance-app] [Thread-29] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:55:04.106+05:30  INFO 14700 --- [finance-app] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
+2025-11-30T08:55:04.110+05:30  INFO 14700 --- [finance-app] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
+2025-11-30T08:55:04.236+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:55:04.236+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:55:04.593+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:55:04.613+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
+2025-11-30T08:55:04.784+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:55:04.784+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:55:04.784+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:55:04.828+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 592 ms
+2025-11-30T08:55:04.912+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:55:04.978+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:55:04.979+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
+2025-11-30T08:55:04.986+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fed81bd
+2025-11-30T08:55:04.986+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
+2025-11-30T08:55:04.994+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:55:04.995+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:55:04.996+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:55:05.103+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:55:05.170+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:55:05.316+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:55:05.382+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: bd797e59-dbe2-4d0c-b330-0626a88d6ed5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:55:05.383+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:55:05.701+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:55:05.703+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.512 seconds (process running for 431.224)
+2025-11-30T08:55:05.707+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:55:30.485+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30T08:55:30.485+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-30T08:55:30.488+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-11-30T08:55:30.720+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-30T08:55:30.727+05:30  INFO 14700 --- [finance-app] [Thread-33] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:55:30.740+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:55:30.745+05:30  INFO 14700 --- [finance-app] [Thread-33] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:55:30.746+05:30  INFO 14700 --- [finance-app] [Thread-33] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
+2025-11-30T08:55:30.754+05:30  INFO 14700 --- [finance-app] [Thread-33] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
+2025-11-30T08:57:38.080+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:57:38.083+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:57:38.431+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:57:38.448+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
+2025-11-30T08:57:38.643+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:57:38.645+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:57:38.645+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:57:38.692+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 607 ms
+2025-11-30T08:57:38.780+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:57:38.839+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:57:38.844+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Starting...
+2025-11-30T08:57:38.853+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-11 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e42e61d
+2025-11-30T08:57:38.853+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Start completed.
+2025-11-30T08:57:38.857+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:57:38.857+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:57:38.859+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:57:38.961+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:57:39.043+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:57:39.176+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:57:39.244+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 88bd7683-2b13-4784-80da-0a31d53c895e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:57:39.251+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:57:39.563+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:57:39.566+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.554 seconds (process running for 585.087)
+2025-11-30T08:57:39.569+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:58:33.173+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-30T08:58:33.175+05:30  INFO 14700 --- [finance-app] [Thread-41] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T08:58:33.187+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T08:58:33.189+05:30  INFO 14700 --- [finance-app] [Thread-41] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:58:33.194+05:30  INFO 14700 --- [finance-app] [Thread-41] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
+2025-11-30T08:58:33.198+05:30  INFO 14700 --- [finance-app] [Thread-41] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
+2025-11-30T08:58:33.377+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T08:58:33.377+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T08:58:33.803+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T08:58:33.822+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 1 JPA repository interface.
+2025-11-30T08:58:34.026+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T08:58:34.026+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T08:58:34.028+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T08:58:34.059+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 682 ms
+2025-11-30T08:58:34.138+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T08:58:34.185+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T08:58:34.202+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Starting...
+2025-11-30T08:58:34.202+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-12 - Added connection com.mysql.cj.jdbc.ConnectionImpl@be839a8
+2025-11-30T08:58:34.202+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Start completed.
+2025-11-30T08:58:34.202+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T08:58:34.202+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T08:58:34.202+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T08:58:34.300+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T08:58:34.356+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T08:58:34.475+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T08:58:34.549+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7a1ed47f-7290-48d4-9335-0351097607fc
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T08:58:34.552+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T08:58:34.834+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T08:58:34.838+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.535 seconds (process running for 640.357)
+2025-11-30T08:58:34.840+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T08:59:05.572+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30T08:59:05.572+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-30T08:59:05.576+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-11-30T09:00:24.807+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-11-30T09:00:24.810+05:30  INFO 14700 --- [finance-app] [Thread-45] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T09:00:24.821+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T09:00:24.822+05:30  INFO 14700 --- [finance-app] [Thread-45] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:24.824+05:30  INFO 14700 --- [finance-app] [Thread-45] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown initiated...
+2025-11-30T09:00:24.829+05:30  INFO 14700 --- [finance-app] [Thread-45] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown completed.
+2025-11-30T09:00:24.967+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T09:00:24.969+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T09:00:25.321+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T09:00:25.345+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2025-11-30T09:00:25.537+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T09:00:25.537+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T09:00:25.546+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T09:00:25.584+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 611 ms
+2025-11-30T09:00:25.684+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T09:00:25.746+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T09:00:25.749+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Starting...
+2025-11-30T09:00:25.756+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-13 - Added connection com.mysql.cj.jdbc.ConnectionImpl@666c38ca
+2025-11-30T09:00:25.756+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Start completed.
+2025-11-30T09:00:25.760+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T09:00:25.760+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T09:00:25.760+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T09:00:25.856+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T09:00:25.915+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:26.039+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T09:00:26.100+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2a51bca6-6943-4315-9d8f-785c0b592603
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T09:00:26.109+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T09:00:26.390+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T09:00:26.390+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.467 seconds (process running for 751.917)
+2025-11-30T09:00:26.399+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T09:00:28.796+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-11-30T09:00:28.797+05:30  INFO 14700 --- [finance-app] [Thread-49] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T09:00:28.810+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T09:00:28.811+05:30  INFO 14700 --- [finance-app] [Thread-49] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:28.814+05:30  INFO 14700 --- [finance-app] [Thread-49] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown initiated...
+2025-11-30T09:00:28.819+05:30  INFO 14700 --- [finance-app] [Thread-49] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown completed.
+2025-11-30T09:00:28.961+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T09:00:28.961+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T09:00:29.395+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T09:00:29.414+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 1 JPA repository interface.
+2025-11-30T09:00:29.611+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T09:00:29.611+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T09:00:29.611+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T09:00:29.651+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 685 ms
+2025-11-30T09:00:29.758+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T09:00:29.826+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T09:00:29.827+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Starting...
+2025-11-30T09:00:29.832+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-14 - Added connection com.mysql.cj.jdbc.ConnectionImpl@755ed160
+2025-11-30T09:00:29.836+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Start completed.
+2025-11-30T09:00:29.838+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T09:00:29.838+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T09:00:29.841+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T09:00:29.933+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T09:00:29.994+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:30.130+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T09:00:30.199+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 40c37e3a-9295-4017-b7f0-3f6530a83f1c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T09:00:30.199+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T09:00:30.479+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T09:00:30.485+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.574 seconds (process running for 756.006)
+2025-11-30T09:00:30.487+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T09:00:47.587+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-30T09:00:47.592+05:30  INFO 14700 --- [finance-app] [Thread-53] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T09:00:47.604+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T09:00:47.609+05:30  INFO 14700 --- [finance-app] [Thread-53] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:47.611+05:30  INFO 14700 --- [finance-app] [Thread-53] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown initiated...
+2025-11-30T09:00:47.616+05:30  INFO 14700 --- [finance-app] [Thread-53] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown completed.
+2025-11-30T09:00:47.786+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Starting FinanceAppApplication using Java 23 with PID 14700 (C:\scalar\dev\Capstone Project\finance-app\target\classes started by pravi in C:\scalar\dev\Capstone Project\finance-app)
+2025-11-30T09:00:47.786+05:30 DEBUG 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Running with Spring Boot v4.0.0, Spring v7.0.1
+2025-11-30T09:00:47.786+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T09:00:48.132+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T09:00:48.159+05:30  INFO 14700 --- [finance-app] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 1 JPA repository interface.
+2025-11-30T09:00:48.324+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-30T09:00:48.327+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T09:00:48.327+05:30  INFO 14700 --- [finance-app] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30T09:00:48.371+05:30  INFO 14700 --- [finance-app] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 581 ms
+2025-11-30T09:00:48.452+05:30  INFO 14700 --- [finance-app] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T09:00:48.511+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T09:00:48.515+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-15 - Starting...
+2025-11-30T09:00:48.519+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-15 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cc1e55d
+2025-11-30T09:00:48.519+05:30  INFO 14700 --- [finance-app] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-15 - Start completed.
+2025-11-30T09:00:48.523+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T09:00:48.526+05:30  WARN 14700 --- [finance-app] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-30T09:00:48.526+05:30  INFO 14700 --- [finance-app] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/finance_app]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: finance_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-30T09:00:48.613+05:30  INFO 14700 --- [finance-app] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T09:00:48.673+05:30  INFO 14700 --- [finance-app] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:00:48.799+05:30  WARN 14700 --- [finance-app] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T09:00:48.865+05:30  WARN 14700 --- [finance-app] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 0876eaa8-2891-4845-88f5-5596c3628695
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-30T09:00:48.865+05:30  INFO 14700 --- [finance-app] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-30T09:00:49.135+05:30  INFO 14700 --- [finance-app] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-30T09:00:49.140+05:30  INFO 14700 --- [finance-app] [restartedMain] o.com.financeapp.FinanceAppApplication   : Started FinanceAppApplication in 1.419 seconds (process running for 774.659)
+2025-11-30T09:00:49.142+05:30  INFO 14700 --- [finance-app] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-30T09:01:10.611+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30T09:01:10.611+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-30T09:01:10.615+05:30  INFO 14700 --- [finance-app] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-11-30T09:05:30.129+05:30  INFO 14700 --- [finance-app] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-30T09:05:30.131+05:30  INFO 14700 --- [finance-app] [Thread-57] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30T09:05:30.142+05:30  INFO 14700 --- [finance-app] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-30T09:05:30.144+05:30  INFO 14700 --- [finance-app] [Thread-57] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T09:05:30.146+05:30  INFO 14700 --- [finance-app] [Thread-57] com.zaxxer.hikari.HikariDataSource       : HikariPool-15 - Shutdown initiated...
+2025-11-30T09:05:30.146+05:30  INFO 14700 --- [finance-app] [Thread-57] com.zaxxer.hikari.HikariDataSource       : HikariPool-15 - Shutdown completed.
